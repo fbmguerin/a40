@@ -104,6 +104,10 @@ Les autres variantes (A405FM, A405S…) n'ont pas été testées.
 
 Après installation, `controle-rom.py` signale `system` comme différent : c'est normal, l'installation modifie la date de montage dans l'en-tête de cette partition.
 
+## Licence
+
+Scripts et documentation : [MIT](LICENSE). L'image TWRP et `update-binary-android14` viennent d'autres projets et gardent leurs propres licences.
+
 ## Merci à
 
 [Gabriel2392](https://github.com/Gabriel2392) (LineageOS 24, [discussion XDA](https://xdaforums.com/t/rom-unofficial-lineageos-24-0-cp2a-a40.4803069/)), Kevios12 et l'équipe Eureka (TWRP), ronnz98 (/e/OS), topjohnwu (samloader), LineageOS.
