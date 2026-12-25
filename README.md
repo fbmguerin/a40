@@ -2,6 +2,8 @@
 
 Ce qui a marché sur **un seul téléphone**, le 25 décembre 2026. ROM non officielle : à vos risques.
 
+**Pour reprendre le projet, avec ou sans IA :** commencer par [AGENTS.md](AGENTS.md). Les détails sont dans [docs/technique.md](docs/technique.md), la suite possible (tests, Linux, Android 18) dans [docs/pistes.md](docs/pistes.md).
+
 ## Téléphone testé
 
 | | |
@@ -93,6 +95,12 @@ Les autres variantes (A405FM, A405S…) n'ont pas été testées.
 | `outils/controle-rom.py` | prépare un script qui relit les partitions du téléphone et les compare à la ROM (module Python `brotli`) |
 | `outils/essai-recovery.sh` | écrit un recovery et surveille s'il démarre (attend `samloader` dans `outils/`) |
 | `outils/vbmeta-vide.py` | fabrique `vbmeta-vide.img` |
+| `outils/infos-recovery.py` | avant d'écrire un recovery, vérifie s'il a le même noyau que BOOT |
+| `outils/analyse-rom.py` | lit une ROM sans l'installer : chiffrement, version, traces de Google (`brotli`) |
+| `outils/extrait-partition.py` | reconstruit l'image `vendor` ou `system` d'une ROM (`brotli`) |
+| `outils/infos-pit.py` | liste les partitions d'un fichier PIT Samsung |
+| `outils/infos-boot.py`, `infos-dtbo.py`, `ramdisk.py`, `compare-fdt.py` | inspectent les images boot, dtbo et recovery |
+| `outils/telecharge.sh`, `zip-distant.py`, `unlz4.py`, `surveille-usb.sh` | utilitaires : gros téléchargements, extraction, suivi USB |
 
 Après installation, `controle-rom.py` signale `system` comme différent : c'est normal, l'installation modifie la date de montage dans l'en-tête de cette partition.
 

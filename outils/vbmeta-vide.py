@@ -1,4 +1,5 @@
 # vbmeta AVB vide : aucune signature, aucun descripteur, flags 3 (verity + verification coupees)
+# usage : vbmeta-vide.py sortie.img
 import struct,sys
 h=b'AVB0'+struct.pack('>II',1,0)+struct.pack('>QQ',0,0)+struct.pack('>I',0)+struct.pack('>10Q',*[0]*10)
 h+=struct.pack('>Q',0)+struct.pack('>I',3)+struct.pack('>I',0)+b'avbtool 1.1.0'.ljust(48,b'\0')

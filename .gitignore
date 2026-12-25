@@ -2,11 +2,11 @@
 /*
 !/.gitignore
 !/README.md
+!/AGENTS.md
+!/docs/
 !/fichiers/
 !/outils/
 vm/
 outils/*
-!outils/corrige-zip.py
-!outils/controle-rom.py
-!outils/essai-recovery.sh
-!outils/vbmeta-vide.py
+!outils/*.py
+!outils/*.sh
